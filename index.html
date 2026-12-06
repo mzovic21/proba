@@ -1,18 +1,54 @@
+
 <!DOCTYPE html>
 <html lang="hr">
 <head>
     <meta charset="UTF-8">
-    <title>Moja prva stranica</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moj portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Pozdrav!</h1>
+    <header>
+        <nav>
+            <h2>Mateo.</h2>
+            <ul>
+                <li><a href="#pocetna">Početna</a></li>
+                <li><a href="#o-meni">O meni</a></li>
+                <li><a href="#projekti">Projekti</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>Ovo nije moja prva web stranica.</p>
+    <main>
+        <section id="pocetna" class="hero">
+            <p class="intro">Pozdrav, ja sam Mateo</p>
+            <h1>Učim programirati i graditi web stranice.</h1>
+            <p>Dobrodošao na moju prvu portfolio stranicu.</p>
+            <a href="#projekti" class="button">Pogledaj moje projekte</a>
+        </section>
 
-    <h2>Moja prva GitHub funkcionalnost</h2>
+        <section id="o-meni">
+            <h2>O meni</h2>
+            <p>
+                Trenutačno učim HTML, CSS, JavaScript,
+                Git i GitHub. Ovo je moj prvi portfolio projekt.
+            </p>
+        </section>
 
-    <p>Uspješno učim raditi s granama!</p>
+        <section id="projekti">
+            <h2>Moji projekti</h2>
+            <div class="project-card">
+                <h3>Moj prvi projekt</h3>
+                <p>Moja prva web stranica izrađena pomoću HTML-a i CSS-a.</p>
+            </div>
+        </section>
+    </main>
 
+    <footer>
+        <p>© 2026 Mateo. Sva prava pridržana.</p>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
